@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>border</title>
+    <style>
+      .outer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .box1 {
+        height: 100px;
+        width: 100px;
+        background-color: lightblue;
+        border: 10px solid blue;
+        margin: 20px;
+        padding: 20px;
+      }
+      .box2 {
+        height: 100px;
+        width: 100px;
+        background-color: lightblue;
+        border: 10px dotted blue;
+        margin: 20px;
+        padding: 20px;
+      }
+      .box3 {
+        height: 100px;
+        width: 100px;
+        background-color: lightblue;
+        border: 10px dashed blue;
+        margin: 20px;
+        padding: 20px;
+      }
+      .box4 {
+        height: 100px;
+        width: 100px;
+        background-color: lightblue;
+        border: 10px double blue;
+        margin: 20px;
+        padding: 20px;
+      }
+
+      .box-side1 {
+        height: 100px;
+        width: 100px;
+        margin: 20px;
+        padding: 20px;
+        border-top: 10px solid salmon;
+        border-left: 10px solid lightgreen;
+        border-bottom: 10px solid salmon;
+        border-right: 10px solid lightblue;
+      }
+      .box-side2 {
+        height: 1px;
+        width: 1px; 
+        margin: 20px;
+        border-top: 50px solid salmon;
+        border-left: 50px solid lightgreen;
+        border-bottom: 50px solid salmon;
+        border-right: 50px solid lightblue;       
+        
+      }
+      .box-side3 {
+        height: 1px;
+        width: 1px;
+        margin: 20px;
+
+        border-top: 50px solid salmon;
+        border-left: 50px solid #fff;
+        border-bottom: 50px solid salmon;
+        border-right: 50px solid #fff;
+      }
+      .box-side4 {
+        height: 1px;
+        width: 1px;
+        margin: 20px;
+        
+        border-top: 50px solid #fff;
+        border-left: 50px solid #fff;
+        border-bottom: 50px solid salmon;
+        border-right: 50px solid #fff;
+      }
+      .box-radius1 {
+        height: 100px;
+        width: 100px;
+        margin: 20px;
+        padding: 20px;
+        background-color: lightblue;
+        border: 10px solid rgb(5, 5, 5);
+        border-radius: 20px;
+      }
+      .box-radius2 {
+        height: 100px;
+        width: 100px;
+        margin: 20px;
+        padding: 20px;
+        background-color: lightblue;
+        border: 10px solid rgb(5, 5, 5);
+        border-radius: 50%;
+      }
+      .box-radius3 {
+        height: 100px;
+        width: 100px;
+        margin: 20px;
+        padding: 20px;
+        background-color: lightblue;
+        border: 10px solid rgb(5, 5, 5);
+        border-radius: 100px 0 0 0;
+      }
+      .box-radius4 {
+        height: 100px;
+        width: 100px;
+        margin: 20px;
+        padding: 20px;
+        background-color: lightblue;
+        border: 10px solid rgb(5, 5, 5);
+        border-radius: 100px 100px 0 0;
+      }
+      .box-radius5 {
+        height: 100px;
+        width: 100px;
+        margin: 20px;
+        padding: 20px;
+        background-color: lightblue;
+        border: 10px solid rgb(5, 5, 5);
+        border-radius: 100px 0 100px 0;
+      }
+      .box-radius6 {
+        height: 100px;
+        width: 100px;
+        margin: 20px;
+        padding: 20px;
+        background-color: lightblue;
+        border: 10px solid rgb(5, 5, 5);
+        border-radius: 100px 100px 100px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Border</h1>
+    <div class="outer">
+      <div class="box1">BOX1</div>
+      <div class="box2">BOX2</div>
+      <div class="box3">BOX3</div>
+      <div class="box4">BOX4</div>
+    </div>
+    <h1>CSS Border Sides</h1>
+    <div class="outer">
+      <div class="box-side1"></div>
+      <div class="box-side2"></div>
+      <div class="box-side3"></div>
+      <div class="box-side4"></div>
+    </div>
+    <h1>CSS Border radius</h1>
+    <div class="outer">
+      <div class="box-radius1"></div>
+      <div class="box-radius2"></div>
+      <div class="box-radius3"></div>
+      <div class="box-radius4"></div>
+      <div class="box-radius5"></div>
+      <div class="box-radius6"></div>
+    </div>
+  </body>
+</html>

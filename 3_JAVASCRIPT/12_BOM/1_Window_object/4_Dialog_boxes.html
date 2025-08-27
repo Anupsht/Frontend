@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dialog</title>
+    <style>
+        body {
+            background-color: lightgoldenrodyellow;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn{
+            padding: 8px 12px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button id="inputs" class="btn"> Enter any Numbers:</button>
+    <div>
+        The sum of Entered numbers:
+        <p id="output"></p>
+    </div>
+
+
+    <script>
+        let elementInputNos = document.querySelector("#inputs");
+        let elementOutput = document.querySelector("#output");
+
+        elementInputNos.addEventListener("click", function () {
+            let n1 = prompt("Enter first number:");
+            let n2 = prompt("Enter second number:");
+            let n3 = prompt("Enter third number:");
+
+            Sum = Number(n1) + Number(n2) + Number(n3)
+
+            let choice = confirm("Do you want to sum")
+
+            if (choice) {
+                elementOutput.textContent = Sum;
+            } else {
+                alert("User choose not to log the sum")
+                elementOutput.textContent = "User choose not to log the sum";
+            }
+        })
+    </script>
+
+</body>
+
+</html>

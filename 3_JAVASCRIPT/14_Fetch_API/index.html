@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="id"></h1>
+    <h1 id="quotes"></h1>
+    <h1 id="author"></h1>
+    <h1 id="data"></h1>
+
+    <script>
+
+        let elementId = document.querySelector("#id")
+        let elementQuotes = document.querySelector("#quotes")
+        let elementAuthor = document.querySelector("#author")
+      
+
+
+        fetch('https://dummyjson.com/quotes/30')
+        .then((res) => res.json())
+        .then((data)=> {
+            console.log(data)
+
+            elementId.textContent = data.id
+            elementQuotes.textContent = data.quote
+            elementAuthor.textContent = data.author
+           
+            
+        })
+        .catch((error)=> console.error(error))
+
+
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Event</title>
+</head>
+<body>
+
+    <form action="">
+        <fieldset>
+            <legend>Form Event</legend>
+            <label for="onfocusBlur">onfocus,onblur</label>
+            <input type="text" id="onfocusBlur" > <br>
+            <hr>
+            <label for="OnInput">oninput</label>
+            <input type="text" id="OnInput">
+            <label for="" id="txt"></label>
+
+            <hr>
+            <label for="OnChange">onchange</label>
+            <input type="text" name="" id="OnChange"> 
+            <label for="" id="text"></label><br>
+            <hr>
+            <label for="">onselect</label>
+            <input type="text" name="" id="OnSelect"  value="Select Me"> <br>
+            <hr>
+        </fieldset>
+    </form>
+
+
+    <script>
+        let elementOnfocusBlur = document.querySelector("#onfocusBlur");
+        let elementOnInput = document.querySelector("#OnInput");
+        let elementOnChange = document.querySelector("#OnChange");
+        let elementOnSelect = document.querySelector("#OnSelect");
+
+
+        elementOnfocusBlur.addEventListener("focus",function(){
+            elementOnfocusBlur.style.backgroundColor = "red"
+        })
+        elementOnfocusBlur.addEventListener("blur",function(){
+            elementOnfocusBlur.style.backgroundColor = ""
+        })
+
+        let displayTxt = document.querySelector("#txt");
+        elementOnInput.addEventListener("input",function(){
+            displayTxt.textContent = elementOnInput.value.toUpperCase();
+            
+        })
+
+        let displayText = document.querySelector("#text")
+        elementOnChange.addEventListener("change",function(){
+            displayText.textContent = elementOnChange.value.toUpperCase();
+
+        })
+       
+         
+
+
+
+
+        elementOnSelect.addEventListener("select",function(){
+            elementOnSelect.style.backgroundColor = "green"
+        })
+        elementOnSelect.addEventListener("blur",function(){
+            elementOnSelect.style.backgroundColor = ""
+        })
+
+
+
+
+    </script>
+    
+</body>
+</html>

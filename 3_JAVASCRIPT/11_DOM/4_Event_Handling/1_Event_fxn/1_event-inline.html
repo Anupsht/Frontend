@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event_Inline</title>
+</head>
+<body>
+
+    <div class="buttons">
+
+        <button onclick="alert('You have Submitted the data.')">Submit</button>
+        <button onclick="console.log('This is inline Event.')">Delete</button>
+        <button onclick="Submit()">Submit</button>
+        <button onclick="Delete()">Delete</button>
+    </div>
+
+
+    <script>
+        function Submit(){
+            alert('You have Submitted the data');
+        }
+
+        function Delete(){
+            console.log('This is inline Event.')
+        }
+
+
+    </script>
+</body>
+</html>

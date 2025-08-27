@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #myTable {
+        border-collapse: collapse;
+        border: 1px solid black;
+        width: 50%;
+      }
+
+      th,
+      td {
+        border: 1px solid black;
+        padding: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <table id="myTable">
+      <tr>
+        <th>id</th>
+        <th>Quote</th>
+        <th>Author</th>
+      </tr>
+    </table>
+
+    <script>
+      let elementTable = document.querySelector("#myTable");
+      // builtin promise
+      fetch("http://localhost:3000/todos/1")
+        .then((response) => response.json())
+        .then((data) => {
+          console.log(data);
+          let newRow = document.createElement("tr");
+
+          let tableData1 = document.createElement("td");
+          tableData1.textContent = data["id"];
+
+          let tableData2 = document.createElement("td");
+          tableData2.textContent = data["title"];
+
+          let tableData3 = document.createElement("td");
+          tableData3.textContent = data["completed"];
+
+          newRow.append(tableData1, tableData2, tableData3);
+          elementTable.appendChild(newRow);
+        })
+        .catch((err) => console.error(err));
+    </script>
+  </body>
+</html>

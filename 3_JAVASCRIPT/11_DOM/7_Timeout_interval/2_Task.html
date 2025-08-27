@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CountDown</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .countDown-container{
+            background-color: lightslategray;
+            height: 200px;
+            width: 300px;
+            /* display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center; */
+            border-radius: 10px;
+            padding: 16px;
+        }
+
+        .timer {
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+        }
+    
+        .timer input{
+            padding: 8px 12px;
+            border-radius: 5px;
+            border: none;
+        }
+        .timer label{
+            font-size: 32px;
+            padding: 8px;
+        }
+        .btn{
+            border: none;
+            margin: 8px 16px;
+        display: flex;
+        gap: 3px;
+        justify-content: center;
+        align-items: center;
+        
+        }
+        #start {
+            padding: 6px 16px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+
+        }
+        #reset{
+            padding: 6px 16px;
+            border-radius: 5px;
+            border: none;
+            /* display: flex; */
+            cursor: pointer;
+            
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="countDown-container">
+        <div class="timer">
+            <h3>CountDown Timer</h3>
+            <input type="number" name="setTime" id="setTime">
+            <label id="countDown"></label>
+        
+
+        </div>
+        <div class="btn">
+            <button id="start">Start</button>
+            <button id="reset">Pause</button>
+        </div>
+    </div>
+
+
+    <script>
+        let elementSetTimer = document.querySelector("#setTime");
+        let elementCountDown = document.querySelector("#countDown");
+        let elementStart = document.querySelector("#start")
+        let elementReset = document.querySelector("#reset")
+
+        let setID;
+
+        elementCountDown.textContent = elementSetTimer.value;
+        count = 60;
+        function countDownRun(){
+           if(elementCountDown.textContent >=0)
+                count = count - 1;
+                elementCountDown.textContent = count;
+
+    
+        }
+
+        elementStart.addEventListener('click',function(){
+            setID = setInterval(countDownRun, 1000)
+
+        })
+
+        elementReset.addEventListener('click',function(){
+            clearInterval(setID)
+        })
+
+
+    </script>
+</body>
+</html>

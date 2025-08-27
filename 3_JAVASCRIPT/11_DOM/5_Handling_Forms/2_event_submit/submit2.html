@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="name"></h1>
+    <h1 id="email"></h1>
+
+
+    <script>
+        let elementName = document.querySelector("#name")
+        let elementEmail = document.querySelector("#email")
+        let queryParam = window.location.search
+        console.log(queryParam) //?userName=Anup&email=anup%40gmail.com
+        let query = queryParam.slice(1);
+        console.log(query)
+        let name = null;
+        let email = null;
+
+        let arrQuery = query.split("&");
+        for (const element of arrQuery) {
+            let [key,value] = element.split("=")
+            if(key == "userName"){
+                name = value
+            }
+            if(key == "email"){
+                email =decodeURIComponent(value)
+            }
+            
+        }
+
+        elementName.textContent = "Helloo!!!!" + name;
+        elementEmail.textContent = "Your email is " + email;
+
+
+        
+
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>This is first Paragraph</p>
+    <p>This is Second Paragraph</p>
+
+
+    <script>
+        let elementTag = document.getElementsByTagName("p"); //live
+        let nodeList = document.querySelectorAll("p"); //static
+        console.log("Before Update")
+        console.log(elementTag)
+        console.log(nodeList)
+
+
+        let newElement = document.createElement("p");
+        let newTxt = document.createTextNode("This is new Paragraph");
+        newElement.appendChild(newTxt);
+
+
+        let elementBody = document.querySelector("body");
+        elementBody.append(newElement)
+
+        console.log("After Update")
+        console.log(elementTag)
+        console.log(nodeList)
+
+    </script>
+</body>
+
+</html>

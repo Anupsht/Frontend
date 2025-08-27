@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location</title>
+    <style>
+        body {
+            background-color: lightgoldenrodyellow;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+
+        <p class="loc" id="href"></p>
+        <p class="loc" id="hostName"></p>
+        <p class="loc" id="pathName"></p>
+        <p class="loc" id="Protocol"></p>
+        <p class="loc" id="port"></p>
+
+        <p class="loc" id="search"></p>
+
+    </div>
+
+    <script>
+        let elementHref = document.querySelector("#href");
+        let elementHostname = document.querySelector("#hostName");
+        let elementPathname = document.querySelector("#pathName");
+        let elementProtocol = document.querySelector("#Protocol");
+        let elementPort = document.querySelector("#port");
+
+        let elementSearch = document.querySelector("#search")
+
+        elementHref.textContent = ("Location href: " + window.location.href);
+        elementHostname.textContent = ("Location Hostname: " + window.location.hostname);
+        elementPathname.textContent = ("Location Pathname: " + window.location.pathname);
+        elementProtocol.textContent = ("Location Protocol: " + window.location.protocol);
+        elementPort.textContent = ("Location port: " + window.location.port);
+        
+        elementSearch.textContent = ("Location search: " + window.location.search);
+
+
+
+    </script>
+
+</body>
+
+</html>

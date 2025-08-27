@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Handling</title>
+</head>
+<body>
+    <h1 onmouseover="onMouseOver()" onmouseout="onMouseOut()">innerText, innerHTML,outerHTML,textContent</h1>
+    <br>
+    <button onclick="onClick()">Submit</button> <br> <br>
+    <input type="text" name="" id="username" placeholder="Enter username" onfocus="onFocus()" onblur="onBlur()" onselect="onSelect()">
+
+
+    <script>
+        function onMouseOver(){
+            let heading = document.querySelector("h1")
+            heading.style.backgroundColor = "lightgrey"
+        }
+        function onMouseOut(){
+            let heading = document.querySelector("h1")
+            heading.style.backgroundColor = ""
+        }
+
+        function onClick(){
+            alert("You have Clicked it....")
+        }
+
+        function onFocus(){
+            let txtField = document.querySelector("#username")
+            txtField.style.backgroundColor = "blue"
+        }
+        function onBlur(){
+            let txtField = document.querySelector("#username")
+            txtField.style.backgroundColor = ""
+        }
+
+        function onSelect(){
+            let txtField = document.querySelector("#username")
+            txtField.style.backgroundColor = "lightgreen"
+        }
+
+
+
+
+
+    </script>
+</body>
+</html>

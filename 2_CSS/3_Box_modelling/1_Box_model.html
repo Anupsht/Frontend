@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        h2{
+            text-align: center;
+        }
+        p{
+            text-align: center;
+        }
+        .outer{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .box1{
+            height: 300px;
+            width: 300px;
+            background-color: lightblue;
+            padding: 50px;
+            margin: 20px;
+            border: 15px solid green;
+            box-sizing: border-box;
+        }
+
+        .box2{
+            height: 100px;
+            width: 100px;
+            border: 15px solid green;
+            background-color: lightblue;
+            padding: 50px;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Demonstrating the box model</h2>
+    <p>The css box model consists of borders, padding, margins and actual content</p>
+    <div class="outer">
+        <div class="box1">
+            BOX 1
+            This text is the content of the box. We have added a 50px padding, 20px margin and an 15px green border. All HTML elements can be considered as boxes.
+        </div>
+        <div class="box2">
+            BOX 2
+        </div>
+    </div>
+</body>
+</html>

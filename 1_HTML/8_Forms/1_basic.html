@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <form action="" id="Anup">
+        <fieldset>
+            <legend>User Registration</legend>
+            <label for="u_name">Username: </label>
+            <input type="text" name="Username" id="u_name">
+            <hr>
+            <label for="pass">Password: </label>
+            <input type="password" name="password" id="pass">
+            <hr>
+            <label for="u_email">Email: </label>
+            <input type="email" name="email" id="u_email">
+            <hr>
+            <label for="age">Age: </label>
+            <input type="number" name="age" id="age">
+            <hr>
+            Gender: 
+            <input type="radio" name="Gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="Gender" id="female" value="female">
+            <label for="female">Female</label>
+            <hr>
+            <label for="dob">DOB: </label>
+            <input type="date" name="dob" id="dob">
+            <hr>
+            <label for="tob">TOB: </label>
+            <input type="time" name="tob" id="tob">
+            <hr>
+            Courses: 
+            <input type="checkbox" name="Python" id="python">
+            <label for="python">Python</label>
+            <input type="checkbox" name="Django" id="Django">
+            <label for="Django">Django</label>
+            <input type="checkbox" name="DRF" id="DRF">
+            <label for="DRF">DRF</label>
+            <hr>
+            <label for="color">Color: </label>
+            <input type="color" name="color" id="color">
+            <hr>
+            <label for="url">Website: </label>
+            <input type="url" name="url" id="url">
+            <hr>
+            <label for="feedback">Feedback: </label>
+            <textarea name="feedback" id="feedback" cols="30" rows="10"></textarea>
+            <hr>
+            <label for="uploadfile">Upload CV: </label>
+            <input type="file" name="file" id="uploadfile" accept="image/*">
+            <hr>
+            <label for="country">Country: </label>
+            <select name="country" id="country">
+                <option value="Nepal">Nepal</option> 
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="Canada">Canada</option>
+                <option value="Australia">Australia</option>
+                <option value="UK">UK</option>
+            </select>
+            <!-- <hr>
+            <label for="country">Country: </label>
+            <input list="country" name="country" id="country">
+            <datalist name="country" id="country">
+                <option value="Nepal">Nepal</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="Canada">Canada</option>
+                <option value="Australia">Australia</option>
+                <option value="UK">UK</option>
+            </datalist> -->
+            <hr>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+            <button>Send</button>
+        </fieldset>
+    </form>
+
+    <script>
+
+        document.getElementById("Anup").addEventListener("submit",function(event){
+            event.preventDefault()
+            const formdata = new FormData(event.target)
+            const formvalue = Object.fromEntries(formdata)
+            console.log(formvalue)
+
+        })
+    </script>
+</body>
+</html>

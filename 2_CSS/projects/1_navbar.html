@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NavBar</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: rgb(233, 236, 241);
+      }
+
+      header {
+        background-color: #fff;
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        box-shadow: #000;
+      }
+      .logo {
+        color: #2929f9;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+        font-size: 1.5rem;
+      }
+      ul {
+        display: flex;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 1rem;
+        font-weight: bold;
+      }
+
+      ul li {
+        list-style: none;
+        padding: 8px 12px;
+        margin: 8px 12px;
+      }
+      ul li a {
+        text-decoration: none;
+        color: #000;
+      }
+      ul li a:hover{
+        background-color: lightskyblue ;
+        padding: 8px 12px;
+        border-radius: 10px;
+       
+      }
+
+      .active {
+        color: #2929f9;
+      }
+
+      .btn {
+        display: flex;
+        gap: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .signin {
+        background-color: #fff;
+        color: #2929f9;
+        border: 2px solid #2929f9;
+        border-radius: 20px;
+        padding: 4px 12px;
+      }
+      .register {
+        background-color: #f6a40b;
+        color: #fff;
+        border: none;
+        border-radius: 20px;
+        padding: 4px 12px;
+      }
+
+
+      @media screen and (max-width: 700px) {
+        header{
+            flex-direction: column;
+        }
+
+        ul{
+            flex-direction: column;
+        }
+        
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">Brown INC</div>
+
+      <nav>
+        <ul>
+          <li><a href="" class="active">Home</a></li>
+          <li><a href="">Find Inspiration</a></li>
+          <li><a href="">Learn Figma</a></li>
+          <li><a href="">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="btn">
+        <button class="signin">Sign In</button>
+        <button class="register">Register</button>
+      </div>
+    </header>
+  </body>
+</html>

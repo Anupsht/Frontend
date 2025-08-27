@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="" id="uForm">
+        <fieldset>
+            <legend>Cookies</legend>
+            <label for="uName">Name: </label>
+            <input type="text" name="userName" id="uName" value="Anup">
+            <hr>
+            <label for="uEmail">Email: </label>
+            <input type="email" name="userEmail" id="uEmail" value="anup@gmail.com">
+            <hr>
+            <input type="submit" value="Store in Cookies">
+            <input type="button" value="Get from Cookies" id="btnGet">
+            <input type="button" value="Clear all Cookies" id="btnClear">
+        </fieldset>
+    </form>
+
+
+    <script>
+        let elementForm = document.forms["uForm"];
+        elementForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            let name = document.querySelector("#uName").value.trim();
+            let email = document.querySelector("#uEmail").value.trim();
+
+            document.cookie = `username=${name};expires=Mon, 3 Mar 2026 12:00:00 UTC`;
+            document.cookie = `email=${email};expires=Mon, 3 Mar 2026 12:00:00 UTC`;
+
+        })
+
+        
+        elementGet.addEventListener('click', function(){
+            
+            let Cookies = document.cookie;
+           
+            let name = null;
+            let email = null;
+            let arrCookie = Cookies.split(";");
+        
+            for (const element of arrCookie) {
+                let [key,value] = element.split("=")
+                if(key == "username"){
+                    name = value
+                }
+                if(key.trim() == "email"){
+                    email = value
+                }
+            }
+
+            
+            document.querySelector("#uName").value = name;
+            document.querySelector("#uEmail").value = email;
+          
+
+            
+
+        })
+
+
+        let elementClear = document.querySelector("#btnClear");
+        elementClear.addEventListener('click', function(){
+            document.cookie = "username=; expires=Thu, 01 Jan 1970 00:00:00 UTC";
+            document.cookie = "email=; expires=Thu, 01 Jan 1970 00:00:00 UTC";
+            document.querySelector("#uName").value = "";
+            document.querySelector("#uEmail").value = "";
+        })
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,3 @@
+npm install -g json-server
+create db.json file
+json-server --watch db.json --port 3000

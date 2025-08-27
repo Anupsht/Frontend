@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Session Storage</title>
+</head>
+<body>
+    <form action="" id="uForm">
+        <fieldset>
+            <legend>Session Storage</legend>
+            <label for="uName">Name: </label>
+            <input type="text" name="userName" id="uName">
+            <hr>
+            <label for="uEmail">Email: </label>
+            <input type="email" name="userEmail" id="uEmail">
+            <hr>
+            <input type="submit" value="Store in Session Storage">
+            <input type="button" value="Get from Session Storage" id="btnGet">
+            
+        </fieldset>
+    </form>
+
+
+
+    <script>
+
+        let elementForm = document.forms["uForm"];
+
+        elementForm.addEventListener("submit", function(event){
+            let name = document.querySelector("#uName");
+            let email = document.querySelector("#uEmail");
+            if(!name.value || !email.value){
+                event.preventDefault();
+                alert("All field are Required");
+            }else{
+                sessionStorage.setItem("name",name.value);
+                sessionStorage.setItem("email",email.value);
+            }
+        })
+
+        let elementGet = document.querySelector("#btnGet");
+        elementGet.addEventListener("click", function(){
+            document.querySelector("#uName").value = sessionStorage.getItem("name");
+            document.querySelector("#uEmail").value = sessionStorage.getItem("email");
+        })
+
+        // let elementClear = document.querySelector("#btnClear");
+        // elementClear.addEventListener("click", function(){
+        //     localStorage.clear();
+        //     document.querySelector("#uName").value = ""
+        //     document.querySelector("#uEmail").value = ""
+
+        // })
+        
+        
+    </script>
+    
+</body>
+</html>

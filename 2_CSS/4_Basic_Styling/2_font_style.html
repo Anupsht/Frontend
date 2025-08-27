@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Font Styling</title>
+    <style>
+        *{
+            font-size: 20px;
+        }
+        
+
+      dt {
+        border: 2px solid #000;
+        background-color: lightgreen;
+        padding: 10px;
+      }
+      dd {
+        border: 1px solid #000;
+        padding: 10px;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <dl>
+        <dt>Font Family</dt>
+        <dd>
+          <div style="font-family: 'Times New Roman', Times, serif">
+            font-family: "times new roman", serif;
+          </div>
+          <div>
+            <strong>Serif fonts</strong> have a small stroke at the edges of
+            each letter. They create a sense of formality and elegance.
+          </div>
+        </dd>
+        <dd>
+          <div style="font-family: Arial, Helvetica, sans-serif">
+            font-family: Arial, Helvetica, sans-serif;
+          </div>
+          <div>
+            <strong>sans-serif</strong> fonts have clean lines (no small strokes
+            attached). They create a modern and minimalic look
+          </div>
+        </dd>
+        <dd>
+          <div
+            style="
+              font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+                'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            "
+          >
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+            'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+          </div>
+          <div>
+            <strong>Monospace fonts</strong> - here all the letters have the
+            same fixed width. They create a mechanical look
+          </div>
+        </dd>
+        <dd>
+          <div style="font-family: cursive">font-family: cursive;</div>
+          <div>Cursive fonts initiate human handwritting</div>
+        </dd>
+        <dd>
+          <div style="font-family: fantasy">font-family: fantasy;</div>
+          <div>fantasy fonts are decorative/playful fonts</div>
+        </dd>
+      </dl>
+
+      <dl>
+        <dt>Font Size</dt>
+        <dd>
+          <div style="font-size: 24px">font-size: 24px; #fix font size</div>
+        </dd>
+        <dd style="font-size: 1rem;">
+          <div style="font-size: 1rem">
+            font-size: 1rem; #Relative to root element
+          </div>
+        </dd>
+        <dd>
+          <div style="font-size: 1em">
+            font-size: 24px; #Relative to parent element
+          </div>
+        </dd>
+      </dl>
+
+      <dl>
+        <dt>Font Style</dt>
+        <dd>
+            <div style="font-style: normal;">font-style: normal;</div>
+        </dd>
+        <dd>
+            <div style="font-style: italic;">font-style: italic;</div>
+        </dd>
+      </dl>
+
+      <dl>
+        <dt>Font Weight</dt>
+        <dd>
+            <div style="font-weight: normal;">font-weight: normal;</div>
+        </dd>
+        <dd>
+            <div style="font-weight: bold;">font-weight: bold;</div>
+        </dd>
+      </dl>
+
+      <dl>
+        <dt>Font Varient</dt>
+        <dd>
+            <div style="font-variant: normal;">font-variant: normal;</div>
+        </dd>
+        <dd>
+            <div style="font-variant: small-caps;">font-variant: small-caps;</div>
+        </dd>
+      </dl>
+
+
+    </table>
+  </body>
+</html>

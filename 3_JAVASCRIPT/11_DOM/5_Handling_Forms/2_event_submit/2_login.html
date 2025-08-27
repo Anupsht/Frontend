@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <form action="submit2.html" method="get" id="getForm">
+        <fieldset>
+            <legend>User login</legend>
+            <label for="uname">Username</label>
+            <input type="text" name="userName" id="uname" value="Anup"> <br> <hr>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" value="anup@gmail.com"> <br> <hr>
+
+            <input type="submit" value="Login">
+        </fieldset>
+    </form>
+    
+    <script>
+        let elementForm = document.forms["getForm"]
+        // using function expression
+        elementForm.addEventListener('submit',function(){
+
+            let name = document.querySelector("#uname").value;
+            let email = document.querySelector("#email").value;
+            console.log(`Username: ${name}, Email: ${email}`);
+
+            alert("waiting...")
+            
+        } ) 
+
+    </script>
+</body>
+</html>

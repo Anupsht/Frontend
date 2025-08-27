@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop Propagation</title>
+    <style>
+        #grandParent{
+            background-color: lightgreen;
+            padding: 64px;
+        }
+        #parent{
+            background-color: lightcoral;
+            padding: 56px;
+        }
+        #child{
+            background-color: lightgoldenrodyellow;
+            padding: 48px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="grandParent">GrandParent
+        <div id="parent">Parent
+            <div id="child">Child</div>
+        </div>
+    </div>
+
+
+    <script>
+        let elementGrand = document.querySelector("#grandParent");
+        let elementParent = document.querySelector("#parent");
+        let elementChild = document.querySelector("#child");
+
+        function fxnGrand(){
+            console.log("This is function: GrandParent.");
+        }
+        function fxnParent(event){
+            event.stopPropagation();
+            console.log("This is function: Parent.");
+        }
+        function fxnChild(event){
+            event.stopPropagation();
+            console.log("This is function: Child.");
+        }
+
+      
+        elementChild.addEventListener("click",fxnChild,false);
+
+        elementParent.addEventListener("click",fxnParent,false);
+        elementGrand.addEventListener("click",fxnGrand,false);
+        
+
+
+    </script>
+    
+</body>
+</html>

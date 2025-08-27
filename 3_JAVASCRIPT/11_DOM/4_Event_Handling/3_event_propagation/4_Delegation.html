@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delegation</title>
+</head>
+<body>
+    
+    <ul id="Parent">
+        <li>List 1</li>
+        <li>List 2</li>
+        <li>List 3</li>
+    </ul>
+
+
+    <script>
+        let elementParent = document.querySelector("#Parent");
+
+        function fxnParent(event){
+            if(event.target.tagName == "LI"){
+                console.log(event.target.outerHTML,event.click, event.target.textContent);
+            }
+        }
+
+        elementParent.addEventListener("click",fxnParent);
+
+        let elementPar = document.querySelector("#Parent");
+        for(i=0;i<5;i++){
+            let newLi = document.createElement('li');
+            newLi.textContent = `list ${4+i}**`;
+            elementPar.appendChild(newLi);
+        }
+    </script>
+</body>
+</html>

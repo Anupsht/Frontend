@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <form action="submit.html" method="post" id="uForm">
+        <fieldset>
+            <legend>User Login</legend>
+
+            <label for="uname">Username: </label>
+            <input type="text" id="uname" name="userName"> <br> <hr>
+            <label for="email">Email: </label>
+            <input type="email" name="email" id="email"><br> <hr>
+            <input type="submit" value="Submit">
+        </fieldset>
+    </form>
+
+
+
+    <script>
+        let elementForm = document.querySelector("#uForm");
+
+        elementForm.addEventListener("submit", function(event){
+            event.preventDefault();
+
+            let formData = new FormData(event.target);
+
+            let name = formData.get("userName");
+            let email = formData.get("email");
+        
+            sessionStorage.setItem("name",name);
+            sessionStorage.setItem("email",email);
+    
+            window.location.href = "submit.html";
+
+
+        })
+    </script>
+
+
+    
+    
+</body>
+</html>

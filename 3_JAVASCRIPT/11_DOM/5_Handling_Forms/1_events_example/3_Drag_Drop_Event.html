@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag and Drop Event</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        
+        .container{
+            background-color: lightcoral;
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .left{
+            background-color: lightcyan;
+            height: 300px;
+            width: 200px;
+        }
+
+        .right{
+            background-color: lightgray;
+            height: 300px;
+            width: 200px;
+        }
+
+        li{
+            list-style: none;
+            background-color: lightgreen;
+            padding: 8px;
+            margin: 8px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <ul class="left">
+            <li id="item1" draggable="true">Item 1</li>
+            <li id="item2" draggable="true">Item 2</li>
+        </ul>
+
+        <ul class="right">
+            <li id="item3" draggable="true">Item 3</li>
+            <li id="item4" draggable="true">Item 4</li>
+        </ul>
+    </div>
+    
+
+    <script>
+        let elementContainer = document.querySelector(".container")
+
+        // let elementSource = document.querySelector(".source");
+        // let elementDestination = document.querySelector(".destination");
+        let draggedItem = null;
+
+        elementContainer.addEventListener("dragstart", function(event){
+
+            if(event.target.tagName == "LI"){
+                draggedItem = event.target;
+            }
+
+            if(event.target.tagName == "UL"){
+                event.target.parentElement.insertBefore(draggedItem,event.target)
+            }
+            
+            console.log(event.target.tagName);
+        })
+
+        // elementSource.addEventListener("drag", function(e){
+        //     console.log(e.type)
+        // })
+
+        
+
+        elementContainer.addEventListener("dragover", function(event){
+            event.preventDefault();
+
+        })
+
+        elementContainer.addEventListener("drop", function(event){
+            if(event.target.tagName == "UL"){
+                event.target.appendChild(draggedItem);
+
+                if(event.target.className == "right"){
+                    draggedItem.style.backgroundColor = "green";
+                    draggedItem.style.color = "white";
+                } else {
+                    draggedItem.style.backgroundColor = "lightgreen";
+                    draggedItem.style.color = "black";
+                }
+            }
+
+            if(event.target.tagName == "LI"){
+                event.target.parentElement.insertBefore(draggedItem,event.target)
+
+                if(event.target.parentElement.className == "right"){
+                    draggedItem.style.backgroundColor = "green";
+                    draggedItem.style.color = "white";
+                } else {
+                    draggedItem.style.backgroundColor = "lightgreen";
+                }
+            }
+
+
+
+            console.log(event.target.tagName);
+
+
+        })
+
+
+    </script>
+</body>
+</html>

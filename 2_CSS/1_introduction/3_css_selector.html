@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+
+      /* Universal Selector */
+      *{
+        margin: 0;
+        padding: 0;
+      }
+      
+        /* Element Selector */
+        h1{
+            background-color: rgb(156, 153, 153);
+            color: blue;
+            text-align: center;
+        }
+        /* Class Selector */
+        .paragraph{
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 10px 12px;
+            margin: 20px 20px;
+        }
+        /* ID Selector */
+        #unique{
+            background-color: orange;
+            margin: 20px 20px;
+            padding: 10px 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        /* Attribute Selector */
+         input[type ="text"]{
+            color: red;
+            margin: 20px 20px;
+            padding: 10px;
+
+        }
+        /* Grouping Selector */
+        table, thead, tbody, tr, th,td{
+           margin: 20px 20px;
+            border: 2px solid black;
+            border-collapse: collapse;
+            padding: 15px;
+        }
+    </style>
+  </head>
+  <body>
+    <h1>CSS SELECTOR</h1>
+    <p class="paragraph">
+        Element Selector
+    </p>
+
+    <h2 id="unique">
+        ID SELECTOR
+    </h2>
+<form action="">
+
+    <label for="uname">Username</label>
+    <input type="text" name="username" id="uname">
+    
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Nitesh Tachamo</td>
+            <td>20</td>
+        </tr>
+    </tbody>
+</table>
+
+  </body>
+</html>

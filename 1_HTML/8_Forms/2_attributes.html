@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+</head>
+<body>
+    <fieldset>
+        <legend>User Registration</legend>
+    <form action="">
+            <label for="uname">Username</label>
+            <input type="text" name="username" id="uname" autocomplete="off" placeholder="Enter your username" required autofocus>
+            <hr>
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="min 8 character" minlength="8" required>
+            <hr>
+            <label for="amount">Total amount</label>
+            <input type="text" name="amount" id="amount" value="Rs.5000" readonly required>
+            <hr>
+
+            <label for="code">Promo Code</label>
+            <input type="text" name="code" id="code" value="TODAY200" disabled required>
+            <hr>
+            <input type="hidden" name="user_id" value="12345">
+            <input type="hidden" name="csrf_token" value="abc123df">
+            <button>submit</button>
+            <button>Reset</button>
+        </form>
+    </fieldset>
+</body>
+</html>

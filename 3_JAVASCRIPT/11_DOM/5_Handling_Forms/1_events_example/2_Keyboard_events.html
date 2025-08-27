@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Event</title>
+</head>
+
+<body>
+    <form action="">
+        <fieldset>
+            <legend>Keyboard Events</legend>
+            <label for="keyPress">onkeypress</label>
+            <input type="text" name="" id="keyPress"> <br>
+            <hr>
+            <label for="keyDowm">onkeydown</label>
+            <input type="text" name="" id="event2"> <br>
+            <hr>
+            <label for="keyUP">onkeyup</label>
+            <input type="text" name="" id="event3"> <br>
+
+        </fieldset>
+    </form>
+
+
+    <script>
+        let keyPress = document.querySelector("#keyPress");
+        let elementEvent2 = document.querySelector("#event2");
+        let elementEvent3 = document.querySelector("#event3");
+
+        keyPress.addEventListener("keypress", function (event) {
+            console.log(event)
+            console.log(event.key, event.keyCode)
+
+
+        })
+
+        elementEvent2.addEventListener("keydown", function (event) {
+            console.log(event)
+            console.log(event.key, event.keyCode)
+        })
+
+
+
+        elementEvent3.addEventListener("keyup", function (event) {
+            console.log(event)
+            console.log(event.key, event.keyCode)
+
+
+        })
+    </script>
+</body>
+
+</html>

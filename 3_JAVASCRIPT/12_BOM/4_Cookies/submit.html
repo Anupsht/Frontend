@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="name"></h1>
+    <h1 id="email"></h1>
+    
+    
+ 
+    <script>
+        let elementName = document.querySelector("#name");
+        let elementEmail = document.querySelector("#email");
+       
+
+        let strCookies = document.cookie; // username=Anup; email=abc@gmail.com
+        console.log(strCookies)
+        let arrCookies = strCookies.split("; ");
+        console.log(arrCookies)
+        let uName = null;
+        let uEmail = null;
+        for (const element of arrCookies) {
+            let [key,value] = element.split("=")
+            if(key == "username"){
+                uName = value
+            }
+            if(key == "email"){
+                uEmail = value
+            }
+        }
+        elementName.textContent = "Username: " + uName;
+        elementEmail.textContent = "Your Email is : " + uEmail;
+
+       
+          
+        
+
+        
+        
+
+
+
+
+
+    </script>
+</body>
+
+</html>

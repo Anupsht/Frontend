@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facebook - login page</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      header {
+        background-color: rgb(255, 255, 255);
+        height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+      }
+      header .facebook{
+        
+        padding: 20px;
+      }
+      header h1 {
+        color: #3510eb;
+        font-size: 2.5rem;
+      }
+      header p {
+        font-size: 1.5rem;
+      }
+
+      .login-form {
+        
+        background-color: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0 0 10px #cecccc;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+        text-align: center;
+      }
+      .login {
+        
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        justify-content: center;
+      }
+      .login input {
+        width: 320px;
+        border: 1px solid #c9c7c7;
+        border-radius: 5px;
+        padding: 10px;
+      }
+      .login .btn {
+        background-color: #3510eb;
+        border-radius: 5px;
+        border: none;
+        padding: 10px;
+        color: #fff;
+        width: 320px;
+      }
+      .login a {
+        text-decoration: none;
+        color: #3510eb;
+      }
+      .create-btn{
+        background-color: #0de844;
+        border: none;
+        
+        border-radius: 5px;
+        padding: 10px;
+        text-decoration: none;
+        color: #fff;
+        
+       
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="facebook">
+        <h1>facebook</h1>
+        <p>Connect with friends and the world around you on Facebook.</p>
+      </div>
+      <div class="login-form">
+        <form action="">
+          <div class="login">
+            <input
+              type="text"
+              name="u_name"
+              placeholder="Email or phone number"
+            />
+            <input type="password" name="password" placeholder="Password" />
+            <button class="btn">Log in</button>
+            <a href="">Forget password?</a>
+          </div>
+        </form>
+
+        <hr />
+        <div>
+         
+          <button class="create-btn">Create new account</button>
+        </div>
+      </div>
+    </header>
+  </body>
+</html>
+
+

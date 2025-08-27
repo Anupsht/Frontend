@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: lightgray;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        #displayTime{
+            
+            font-size: 80px;
+            padding: 12px 24px;
+            border: none;
+
+        }
+    </style>
+</head>
+<body>
+    <h1 id="displayTime"></h1>
+
+    <script>
+        let elementDisplay = document.querySelector("#displayTime");
+
+        let i = 5;
+        setInterval(()=>{
+            elementDisplay.textContent = i;
+            i = i -1;
+            if(i == 0){
+                window.close();
+            }
+        }, 1000);
+
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="heading">Selecting Elements (Read - R in CRUD)</h1>
+
+    <p class="paragraph">This is first paragraph.</p>
+    <p class="paragraph">This is second paragraph.</p>
+    <p class="paragraph">This is third paragraph.</p>
+
+    <ul>
+      <li class="item">item 1</li>
+      <li class="item">item 2</li>
+      <li class="item">item 3</li>
+    </ul>
+
+    <script>
+      //HTMLCollection (Live)
+      let elementById = document.getElementById("heading");
+      let elementByClass = document.getElementsByClassName("paragraph");
+      let elementByTag = document.getElementsByTagName("li");
+
+      let querySelectorId = document.querySelector("#heading");
+      let querySelectorClass = document.querySelector(".paragraph");
+      let querySelectorTag = document.querySelector("li");
+
+      //NodeList (Static)
+      let querySelectorAllId = document.querySelectorAll("#heading");
+      let querySelectorAllClass = document.querySelectorAll(".paragraph");
+      let querySelectorAllTag = document.querySelectorAll("li");
+    </script>
+  </body>
+</html>

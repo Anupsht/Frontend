@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timers_ intervals</title>
+</head>
+<body>
+
+    <button id="btn1">setTimeout</button>
+    <button id="btn2">clearTimeout</button>
+    <label id="out1"></label> <br><br>
+
+    <button id="btn3">setInterval</button>
+    <button id="btn4">clearInterval</button>
+    <label id="out2"></label> 
+
+
+    <script>
+
+        let elementBtn1 = document.querySelector("#btn1")
+        let elementBtn2 = document.querySelector("#btn2")
+        let elementBtn3 = document.querySelector("#btn3")
+        let elementBtn4 = document.querySelector("#btn4")
+
+        function fxn1(){
+            document.querySelector("#out1").textContent = "Hello";
+        }
+
+        let setTimerID;
+        elementBtn1.addEventListener("click",function(){
+            setTimerID = setTimeout(fxn1, 5000);
+        })
+
+        elementBtn2.addEventListener("click",function(){
+            clearTimeout(setTimerID);
+        })
+
+        // Interval
+        function fxn2(){
+            const date = new Date();
+
+            document.querySelector("#out2").textContent = date.toLocaleTimeString();
+        }
+
+        let setIntervalID;
+        elementBtn3.addEventListener("click",function(){
+            setIntervalID = setInterval(fxn2, 1000);
+        })
+
+        elementBtn4.addEventListener("click",function(){
+            clearInterval(setIntervalID);
+        })
+    </script>
+    
+</body>
+</html>

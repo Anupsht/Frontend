@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+
+      /* Universal Selector */
+      *{
+        margin: 0;
+        padding: 0;
+      }
+      
+        /* Attribute Selector */
+         input[type ="text"]{
+            color: red;
+            margin: 20px 20px;
+            padding: 10px;
+
+        }
+         input[type ="submit"]{
+            color: red;
+            margin: 20px;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: lightgreen;
+        }
+        [title~="red"]{
+            border: 2px solid rgb(244, 31, 8);
+            padding: 10px;
+        }
+        a[target="_blank"]{
+            background-color: blueviolet;
+            padding: 10px;
+
+        }
+       
+        
+    </style>
+  </head>
+  <body>
+    
+<form action="">
+
+    <label for="uname" title="red">Username</label>
+    <input type="text" name="username" id="uname" > <br>
+    <input type="submit" name="submit" value="submit">
+    
+</form>
+<a href="./1_Simple_selector.html">SIMPLE</a>
+
+
+
+  </body>
+</html>

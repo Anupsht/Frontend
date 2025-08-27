@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            background-color: lightgray;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .area {
+            font-size: 32px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p id="outerArea" class="area"></p>
+    <p id="innerArea" class="area"></p>
+    <p id="screenArea" class="area"></p>
+
+
+    <script>
+        let elementOuterArea = document.querySelector("#outerArea");
+        let elementInnerArea = document.querySelector("#innerArea");
+        let elementScreenArea = document.querySelector("#screenArea");
+
+        elementOuterArea.textContent = ("Outer Area: " + outerWidth + " X " + outerHeight + "(px)");
+        elementInnerArea.textContent = ("Inner Area: " + innerWidth + " X " + innerHeight + "(px)");
+        elementScreenArea.textContent = ("Screen Area: " + screen.width + " X " + screen.height + "(px)");
+
+    </script>
+
+</body>
+
+</html>

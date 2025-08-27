@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event_Fxn_example1</title>
+</head>
+<body>
+    <div class="container">
+        <p onmouseover="OnMouseOver()" onmouseout="OnMouseOut()">This a first paragraph</p>
+    </div>
+
+    
+
+<script>
+   
+    function OnMouseOver(){
+        let p = document.querySelector('p')
+        p.style.backgroundColor = "lightblue"
+    }
+    function OnMouseOut(){
+        let p = document.querySelector('p')
+        p.style.backgroundColor = ""
+    }
+</script>
+    
+</body>
+</html>

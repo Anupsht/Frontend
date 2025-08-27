@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .outer-box{
+            background-color: lightgray;
+            height: 100vh;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-direction: row-reverse;
+        }
+        .box{
+            height: 200px;
+            width: 200px;
+            background-color: lightsalmon;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer-box">
+        <div class="box b1">1</div>
+        <div class="box b2">2</div>
+        <div class="box b3">3</div>
+    </div>
+</body>
+</html>

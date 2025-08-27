@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <button id="btn1">Button1</button> <br> <br>
+    <button id="btn2">Button2</button>
+
+    <script>
+        let eleBtn1 = document.querySelector("#btn1")
+        let eleBtn2 = document.querySelector("#btn2")
+
+        function fxn1(){
+            console.log("This is fxn1");
+        }
+        function fxn2(){
+            console.log("This is fxn2");
+        }
+        function fxn3(){
+            console.log("This is fxn3");
+        }
+
+        eleBtn1.addEventListener("click",fxn1);
+        eleBtn2.addEventListener("click",fxn2);
+        eleBtn2.addEventListener("click",fxn3);
+    </script>
+</body>
+</html>

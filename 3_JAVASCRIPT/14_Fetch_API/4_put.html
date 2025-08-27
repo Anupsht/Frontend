@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="btn">PUT</button>
+
+    <script>
+      let elementBtn = document.querySelector("#btn");
+
+      elementBtn.addEventListener("click", function (event) {
+        fetch("http://localhost:3000/todos/4", {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            title: "Updateded: React class will start from sunday. ",
+            completed: false,
+          }),
+        })
+          .then((response) => response.json())
+          .then((data) => console.log(data))
+          .catch((err) => console.error(err));
+      });
+    </script>
+  </body>
+</html>

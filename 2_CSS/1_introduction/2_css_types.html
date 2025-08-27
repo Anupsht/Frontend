@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>CSS types</title>
+    <style>
+      .a {
+        width: 100px;
+        margin: auto;
+      }
+
+      .internal {
+        color: green;
+        background-color: #fff;
+        padding: 10px;
+        margin: 10px;
+        border: 2px solid green;
+        border-radius: 10px;
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <!-- Inline CSS -->
+      <p style="color: rgb(255, 255, 255); font-size: 16px">Inline CSS</p>
+
+      <!-- Internal CSS -->
+      <div class="a">
+        <h1 class="internal">Internal CSS</h1>
+      </div>
+
+      <!-- External -->
+      <div class="container">
+        <h1>External CSS</h1>
+      </div>
+    </main>
+  </body>
+</html>

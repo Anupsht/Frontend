@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <h1 id="e1">
+      element 1.1, <span style="visibility: hidden"> element 1.2 </span>,
+      <i>element 1.3</i>
+    </h1>
+
+    <img
+      id="e2"
+      src="https://i.ibb.co/svF8Rchc/attributes.png"
+      alt="These are attributes"
+    />
+
+    <h1 id="e3" class="text-danger bg-info text-decoration-underline">
+      element 3
+    </h1>
+
+    <h1 id="e4">element 4</h1>
+
+    <h1 class="pt-5">4. Manipulating Elements (Update - U in CRUD)</h1>
+    <ul>
+      <li>element.innerText → Gets/sets visible text inside an element</li>
+      <li>element.textContent → Gets/sets all text, including hidden text</li>
+      <li>element.innerHTML → Gets/sets inner HTML content</li>
+      <li>element.outerHTML → Gets/sets the entire HTML of the element</li>
+
+      <li class="pt-3">element.getAttribute(name) → Gets an attribute</li>
+      <li>element.setAttribute(name, value) → Sets an attribute</li>
+      <li>element.removeAttribute(name) → Removes an attribute</li>
+      <li>element.hasAttribute(name) → Checks if an attribute exists</li>
+
+      <li class="pt-3">element.className → Gets/sets all class names</li>
+      <li>element.classList → Gets/sets all class names</li>
+      <li>element.classList.add(className) → Adds a class</li>
+      <li>element.classList.remove(className) → Removes a class</li>
+      <li>element.classList.toggle(className) → Toggles a class</li>
+      <li>element.classList.contains(className) → Checks if a class exists</li>
+
+      <li class="pt-3">
+        element.style.property → Sets inline styles (e.g., element.style.color
+        ='red')
+      </li>
+    </ul>
+
+    <script>
+      // 4. Manipulating Elements (Update - U in CRUD)
+        // let element1 = document.querySelector("#e1");
+      /* 
+    // console.log(element1)
+// console.log(element1.innerText)
+// console.log(element1.textContent)
+// console.log(element1.innerHTML)
+// console.log(element1.outerHTML)
+
+ */
+      //   let element2 = document.querySelector("#e2");
+      /* 
+    console.log(element2)
+console.log(element2.getAttribute("id"))
+element2.setAttribute("width","500px")
+element2.removeAttribute("src")
+console.log(element2.hasAttribute("src"))
+    */
+      //    let element3 = document.querySelector("#e3");
+      /* 
+console.log(element3)
+console.log(element3.className)
+console.log(element3.classList)
+element3.classList.add("fw-bold")
+element3.classList.remove("fw-bold")
+element3.classList.toggle("text-decoration-underline")
+console.log(element3.classList.contains("text-decoration-underline"))
+*/
+
+      // let element4 = document.querySelector("#e4")
+      /* 
+console.log(element4)
+element4.style.color = "red"
+element4.style.backgroundColor = "yellow"
+element4.style.border = "5px solid black"
+*/
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

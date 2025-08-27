@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setInterval</title>
+</head>
+<body>
+
+    <button id="btn1">setInterval</button>
+    <button id="btn2">clearInterval</button>
+    <label id="out1"></label> 
+
+
+    <script>
+           let elementBtn1 = document.querySelector("#btn1")
+           let elementBtn2 = document.querySelector("#btn2")
+
+
+           function fxn2(){
+            const date = new Date();
+
+            document.querySelector("#out1").textContent = date.toLocaleTimeString();
+        }
+
+        let setIntervalID;
+        elementBtn1.addEventListener("click",function(){
+            setIntervalID = setInterval(fxn2, 1000);
+        })
+
+        elementBtn2.addEventListener("click",function(){
+            clearInterval(setIntervalID);
+        })
+    </script>
+    
+</body>
+</html>

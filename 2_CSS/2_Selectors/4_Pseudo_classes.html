@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo</title>
+    <style>
+        ul{
+            font-size: 20px;
+        }
+        a:link{
+            color: red;
+        }
+
+        a:visited{
+            color: green;
+        }
+
+        a:hover{
+            color: yellow;
+        }
+
+        a:active{
+            color: blue;
+        }
+        ul .active{
+            color: #08aef5;
+        }
+
+       
+        p{
+            display: none;
+            border: 1px solid black;
+            font-size: 24px;
+        }
+        div:hover p{
+            background-color: #08aef5;
+            display: block;
+            
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="https://www.google.com/nepal"> Link</a></li>
+            <li><a href="https://www.facebook.com/nepal"> Visited</a></li>
+            <li><a href="https://www.pinterest.com/nepal"> Hover</a></li>
+            <li><a href="https://www.youtube.com/nepal" class="active"> active</a></li>
+        </ul>
+
+    </nav>
+        <div>
+            <h1>
+                Show some important notes:
+            </h1>
+            <p>Note: a:hover must come after a:link and a:visited in the css definition. a:active must come after a:hover in the css definition in order to be effective</p>
+        </div>
+        
+</body>
+</html>

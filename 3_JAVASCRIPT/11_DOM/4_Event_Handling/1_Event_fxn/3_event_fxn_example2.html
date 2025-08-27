@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" placeholder="Enter your name" onfocus="OnFocus()" onblur="OnBlur()" onselect="OnSelect()" id="name">
+
+
+    <script>
+
+        function OnFocus(){
+            let inp = document.querySelector('#name')
+            inp.style.background = "red"
+        }
+        function OnSelect(){
+            let inp = document.querySelector('#name')
+            inp.style.background = "Blue"
+        }
+        function OnBlur(){
+            let inp = document.querySelector('#name')
+            inp.style.background = ""
+        }
+    </script>
+</body>
+</html>

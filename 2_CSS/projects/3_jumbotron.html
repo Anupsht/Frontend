@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+      header {
+        background-color: #343a40;
+        padding: 8px 16px;
+      }
+      header .navbar {
+        display: flex;
+      }
+      header .navbar .logo {
+        font-size: 24px;
+        padding: 5px;
+        color: #ffffff;
+      }
+      .navbar .nav-item {
+       
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .navbar .nav-item ul {
+        display: flex;
+        gap: 20px;
+        padding: 8px 12px;
+      }
+      .navbar .nav-item ul li {
+        list-style: none;
+      }
+      .navbar .nav-item a {
+        text-decoration: none;
+        color: #b5b3b3;
+      }
+      .navbar .nav-item  .active{
+        color: #ffffff;
+      }
+      .navbar .nav-item  .disabled{
+        pointer-events: none;
+        cursor: not-allowed;
+      }
+      .nav-item .search input {
+        padding: 6px 12px;
+        border-radius: 5px;
+        border: none;
+        
+      }
+
+      .nav-item .search button {
+        background-color: #343a40;
+        color: #28a745;
+        border: 1px solid #28a745;
+        border-radius: 4px;
+        padding: 6px;
+        /* margin-right: 10px; */
+        cursor: pointer;
+      }
+      .nav-item .search button:hover{
+        background-color: #28a745;
+        color: #ffffff;
+      }
+
+      /* hero section */
+      .container{
+        background-color: #e7e7e7;
+        height: 40vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        
+        
+        
+      }
+      .container .hero{
+        width: 1200px;       
+        margin: auto;
+        padding: 0 15px;
+        
+        
+      }
+      .container .hero h1{
+        
+        font-size: 72px;
+        line-height: 86px;
+        font-weight: 300;
+        font-style: normal;
+        
+      }
+      .container .hero p{
+        font-size: 16px;
+        letter-spacing: normal;
+        text-align: left;
+        line-height: 24px;
+        font-style: normal;
+        font-weight: 400;
+        margin-top: 15px;
+      }
+      .container .hero .btn{
+        background-color: #007bff;
+        border-radius: 5px;
+        padding: 8px 16px;
+        border: none;
+        color: #ffffff;
+        font-size: 20px;
+        line-height: 30px;
+        font-weight: 400;
+        font-style: normal;
+        margin-top: 15px;
+      }
+      
+      .row{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        width: 1200px;
+        margin: auto;
+        
+       
+      }
+      .row .box{
+        height: 284px;
+        width: 380px;
+        padding: 0 15px;
+        /* text-align: left; */
+        margin-top: 20px;
+      }
+      .row .box h2{
+        font-size: 32px;
+        font-weight: 500;
+        line-height: 38px;
+        margin-bottom: 8px;
+      }
+      .row .box p{
+        font-size: 16px;
+        line-height: 24px;
+        margin-bottom: 16px;
+      }
+
+      .row .box .btn{
+        background-color: #6c757d;
+        padding: 6px 12px;
+        border-radius: 4px;
+        border: none;
+        color: #ffffff;
+        font-size: 16px;
+        line-height: 24px;
+        cursor: pointer;
+
+      }
+      hr{
+        width: 1200px;
+        margin: auto;
+      }
+
+      footer{
+        width: 1200px;
+        margin: auto;
+        padding: 0 15px;
+        
+      }
+      footer .top-footer{
+        margin-top: 16px;
+        
+      }
+
+
+
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo">Navbar</div>
+        <div class="nav-item">
+          <ul>
+            <li><a href="" class="active">Home</a></li>
+            <li><a href="">Link</a></li>
+            <li><a href="" class="disabled">Disabled</a></li>
+            <li><a href="">Dropdown</a></li>
+          </ul>
+          <div class="search">
+            <input type="text" placeholder="Search" />
+            <button>Search</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+        <section class="container">
+          <div class="hero">
+            <h1>Hello, world!</h1>
+            <p>This is a template for a simple marketing or informational website.It includes a large callout called a jumbotron and three suppotting pieces of content. Use it as a starting point to create something more unique.</p>
+            <div>
+                <button class="btn">Learn more »</button>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          
+            
+            <div class="row">
+              <div class="box" >
+                <h2>Heading</h2>
+                <p>Will you do the same for me? It's time to face the music I'm no longer your muse. Heard it's beautiful, be the judge and my girls gonna take a vote. I can feel a phoenix inside of me. Heaven is jealous of our love, angels are crying from up above. Yeah, you take me to utopia.</p>
+                <button class="btn">View details »</button>
+              </div>
+              <div class="box">
+                <h2>Heading</h2>
+                <p>Standing on the frontline when the bombs start to fall. Heaven is jealous of our love, angels are crying from up above. Can't replace you with a million rings. Boy, when you're with me I'll give you a taste. There’s no going back. Before you met me I was alright but things were kinda heavy. Heavy is the head that wears the crown.</p>
+                <button class="btn">View details »</button>
+              </div>
+              <div class="box">
+                <h2>Heading</h2>
+                <p>Playing ping pong all night long, everything's all neon and hazy. Yeah, she's so in demand. She's sweet as pie but if you break her heart. But down to earth. It's time to face the music I'm no longer your muse. I guess that I forgot I had a choice.</p>
+                <button class="btn">View details »</button>
+              </div>
+            </div>
+            <hr>
+        </section>
+    </main>
+    <footer>
+      <div class="top-footer"></div>
+      <p>&copy; Company 2017-2024</p>
+    </footer>
+  </body>
+</html>

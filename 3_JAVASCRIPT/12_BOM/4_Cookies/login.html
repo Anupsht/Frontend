@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookies</title>
+</head>
+
+<body>
+    <form action="submit.html" method="post" id="uForm">
+        <fieldset>
+            <legend>User Form</legend>
+            <label for="userName">Username: </label>
+            <input type="text" name="uName" id="username">
+            <hr>
+            <label for="email">Email: </label>
+            <input type="text" name="email" id="email"> <br>
+            <hr>
+            <input type="submit" value="Login">
+
+        </fieldset>
+    </form>
+
+
+
+
+    <script>
+        let formData = document.querySelector("#uForm");
+
+        formData.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            let name = document.querySelector("#username").value.trim();
+            let email = document.querySelector("#email").value.trim();
+
+            document.cookie = `username=${name};expires=Mon, 3 Mar 2026 12:00:00 UTC`;
+            document.cookie = `email=${email};expires=Mon, 3 Mar 2026 12:00:00 UTC`;
+
+            window.location.href = "submit.html"
+
+
+        })
+
+
+    </script>
+
+</body>
+
+</html>
